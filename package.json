@@ -1,0 +1,30 @@
+{
+  "name": "mi_portafolio",
+  "version": "1.0.0",
+  "description": "Página de una sola vista con HTML, Tailwind CSS (CDN) y JavaScript puro.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ronaldmera/Mi_Portafolio.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/Ronaldmera/Mi_Portafolio/issues"
+  },
+  "homepage": "https://github.com/Ronaldmera/Mi_Portafolio#readme",
+  "devDependencies": {
+    "vite": "^8.4.1"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "tailwindcss": "^4.3.5"
+  }
+}

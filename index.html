@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" class="scroll-smooth">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -14,1037 +14,1099 @@
     />
 
     <meta name="author" content="Ronald Dev" />
-    <link rel="icon" href="/icono.svg" type="image/x-icon" />
-    <!-- importando bootstrap -->
+    <link rel="icon" href="/logo-pequeño.svg" type="image/x-icon" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link
-      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/css/bootstrap.min.css"
-      rel="stylesheet"
-      integrity="sha384-4Q6Gf2aSP4eDXB8Miphtr37CMZZQ5oXLH2yaXMJ2w8e2ZtHTl7GptT4jmndRuHDT"
-      crossorigin="anonymous"
-    />
-    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
-    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
-    <!-- cargando fuente de google fonts -->
-    <link
-      href="https://fonts.googleapis.com/css2?family=Hubot+Sans:wght@400;600;700&family=Mona+Sans:wght@400;500;600&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
       rel="stylesheet"
     />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
-
+    <link rel="stylesheet" href="css/styles.css" />
+    <!-- importando bootstrap icons -->
     <link
       rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.css"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
     />
-    <link rel="stylesheet" href="assets/css/header.css" />
-    <link rel="stylesheet" href="assets/css/global.css" />
-    <link rel="stylesheet" href="assets/css/home.css" />
-    <link rel="stylesheet" href="assets/css/projects.css" />
-    <link rel="stylesheet" href="assets/css/education.css" />
-    <link rel="stylesheet" href="assets/css/contact.css" />
-    <!-- iconos de bootstrap -->
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
-    />
-
-    <script src="https://cdn.jsdelivr.net/npm/swiper@12/swiper-bundle.min.js"></script>
-    <!-- scripts -->
     <!-- Libreria EmailJS para enviar correos-->
     <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-    <script src="scripts/sendForm.js" defer></script>
-    <script src="scripts/hamburguer.js" defer></script>
-
-    <script
-      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.6/dist/js/bootstrap.bundle.min.js"
-      integrity="sha384-j1CDi7MgGQ12Z7Qab0qlWQ/Qqz24Gc6BM0thvEMVjHnfYGF0rmFCozFSxQBxwHKO"
-      crossorigin="anonymous"
-    ></script>
-    <script src="scripts/dateFooter.js" defer></script>
+    <script src="./js/main.js" defer></script>
   </head>
-
-  <body>
-    <div class="container social-bar">
-      <div class="d-flex justify-content-end box gap-3 py-1">
-        <a
-          href="https://wa.me/+573005791413"
-          target="_blank"
-          class="text-white-50 text-decoration-none"
-        >
-          <i class="bi bi-whatsapp"></i>
-        </a>
-        <a
-          href="https://www.facebook.com/ronald.mera.5070?mibextid=rS40aB7S9Ucbxw6v"
-          class="text-white-50 text-decoration-none"
-          target="_blank"
-        >
-          <i class="bi bi-facebook"></i>
-        </a>
-
-        <a
-          href="https://www.instagram.com/ronaldalme1230?igsh=YzljYTk1ODg3Zg=="
-          class="text-white-50 text-decoration-none"
-          target="_blank"
-        >
-          <i class="bi bi-instagram"></i>
-        </a>
-        <a
-          href="https://www.linkedin.com/in/ronald-mera-330683315?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
-          class="text-white-50 text-decoration-none"
-          target="_blank"
-        >
-          <i class="bi bi-linkedin"></i>
-        </a>
-        <a
-          href="https://github.com/Ronaldmera"
-          class="text-white-50 text-decoration-none"
-          target="_blank"
-        >
-          <i class="bi bi-github"></i>
-        </a>
-        <a
-          href="https://www.tiktok.com/@ronaldmera941?_t=ZS-8wsMpOb09vE&_r=1"
-          class="text-white-50 text-decoration-none"
-          target="_blank"
-        >
-          <i class="bi bi-tiktok"></i>
-        </a>
-      </div>
-    </div>
-    <nav
-      class="navbar navbar-expand-lg shadow-sm position-sticky sticky-top"
-      data-aos="fade"
-      data-aos-duration="1000"
-      data-aos-delay="100"
-      data-aos-easing="ease-out"
+  <body class="font-sans antialiased">
+    <header
+      class="site sticky z-50 border-b border-line bg-bg/90 backdrop-blur"
     >
-      <div class="container d-flex bg-color-primary">
-        <div class="d-flex align-items-center">
-          <a href="#home" class="mb-0 fs-4 text-primary text-decoration-none">
-            Ronald <span class="text-light">Dev</span>
-          </a>
-        </div>
-
-        <!-- Botón responsive -->
+      <nav
+        class="mx-auto flex max-w-6xl items-center justify-between px-5 py-4"
+        aria-label="Principal"
+      >
+        <a href="#home" class="text-lg font-extrabold tracking-tight"
+          >Ronald<span class="text-strong">Mera</span></a
+        >
+        <ul
+          id="menu"
+          class="hidden items-center gap-8 text-sm font-medium md:flex"
+        >
+          <li><a class="nav-link" href="#home">Inicio</a></li>
+          <li><a class="nav-link" href="#about">Sobre mí</a></li>
+          <li><a class="nav-link" href="#technologies">Tecnologías</a></li>
+          <li><a class="nav-link" href="#projects">Proyectos</a></li>
+          <li><a class="nav-link" href="#contact">Contacto</a></li>
+        </ul>
         <button
-          class="navbar-toggler p-2"
-          type="button"
-          data-bs-toggle="collapse"
-          data-bs-target="#navbarNavDropdown"
-          aria-controls="navbarNavDropdown"
+          id="burger"
+          class="rounded-lg border border-line p-2 md:hidden"
+          aria-label="Abrir menú"
           aria-expanded="false"
-          aria-label="Toggle navigation"
-          id="menu-btn"
+          aria-controls="mobile"
         >
-          <span class="bar"></span>
-          <span class="bar"></span>
-          <span class="bar"></span>
+          <svg
+            width="22"
+            height="22"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+          >
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
         </button>
+      </nav>
+      <ul
+        id="mobile"
+        class="hidden border-t border-line bg-bg px-5 py-3 text-base font-medium md:hidden"
+      >
+        <li><a class="block py-2.5" href="#home">Inicio</a></li>
+        <li><a class="block py-2.5" href="#about">Sobre mí</a></li>
+        <li><a class="block py-2.5" href="#technologies">Tecnologías</a></li>
+        <li><a class="block py-2.5" href="#projects">Proyectos</a></li>
+        <li><a class="block py-2.5" href="#contact">Contacto</a></li>
+      </ul>
+    </header>
 
-        <!-- Contenido del navbar -->
-        <div
-          class="collapse navbar-collapse justify-content-end px-0"
-          id="navbarNavDropdown"
-        >
-          <ul class="navbar-nav gap-0 gap-lg-3">
-            <li class="d-lg-none list-unstyled text-start w-100 mb-0">
-              <h4 class="text-menu">MENÚ</h4>
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#home"
-                ><i class="bi bi-house me-1"></i>Inicio</a
-              >
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#about"
-                ><i class="bi bi-person me-1"></i>Sobre mí</a
-              >
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#technologies"
-                ><i class="bi bi-code-slash me-1"></i>Tecnologías</a
-              >
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#projects-header"
-                ><i class="bi bi-folder me-1"></i>Proyectos</a
-              >
-            </li>
-            <li class="nav-item">
-              <a class="nav-link" href="#contact"
-                ><i class="bi bi-envelope me-1"></i>Contacto</a
-              >
-            </li>
-          </ul>
-        </div>
-      </div>
-    </nav>
     <main>
+      <!-- Inicio -->
       <section id="home">
         <div
-          class="container text-start container-home my-1 d-flex flex-wrap align-items-center justify-content-center"
+          class="mx-auto grid max-w-6xl items-center gap-12 px-5 py-16 md:grid-cols-2 md:py-24"
         >
-          <div
-            class="left col"
-            data-aos="fade-right"
-            data-aos-duration="1000"
-            data-aos-delay="100"
-            style="max-width: 900px"
-          >
-            <div class="text text-capitalize">
-              <p class="text-uppercase small text-white-50">
-                Desarrollador Web
-              </p>
-              <h2 class="fw-bolder color-white">
-                Desarrollo <span class="span">software </span>que conecta ideas
-                con resultados
-              </h2>
-            </div>
-            <p class="text-white-50 pe-lg-5 my-4">
-              Código limpio, diseño moderno y soluciones que generan impacto.
+          <div>
+            <p
+              class="mb-4 inline-flex items-center gap-2 rounded-full border border-line bg-bg px-3 py-1 text-sm text-muted"
+            >
+              <span class="h-2 w-2 rounded-full bg-brand"></span> Disponible
+              para nuevos proyectos
             </p>
-            <div class="d-flex gap-2 text-white">
-              <i class="bi bi-code fs-1"></i>
-              <i class="bi bi-code-slash fs-1"></i>
-            </div>
-            <div class="d-flex flex-row gap-3 gap-lg-5">
+            <h1
+              class="text-4xl font-extrabold leading-[1.1] tracking-tight sm:text-5xl lg:text-6xl"
+            >
+              Hola, soy Ronald, desarrollador de
+              <span class="text-strong">software.</span>
+            </h1>
+            <p class="mt-6 max-w-xl text-lg leading-relaxed text-muted">
+              Convierto ideas en experiencias digitales atractivas, funcionales
+              y fáciles de usar.
+            </p>
+            <div class="mt-8 flex flex-wrap gap-3">
               <a
                 href="https://wa.me/+573005791413"
                 target="_blank"
-                class="btn btns mt-3 rounded-1"
-              >
-                <i class="bi bi-whatsapp me-2"></i> Contáctame
-              </a>
+                class="rounded-xl bg-strong px-2 md:px-6 py-3 font-semibold text-onstrong transition hover:opacity-90"
+                >Contáctame <i class="bi bi-whatsapp ms-1.5"></i
+              ></a>
               <a
                 href="https://drive.google.com/uc?export=download&amp;id=130D6ykZpnEr_Lovg7IBYR9-E_koGSfo8"
-                class="btn btns mt-3 rounded-1"
-              >
-                <i class="bi bi-download me-2"></i> Descargar CV
-              </a>
+                class="rounded-xl border border-strong px-2 md:px-6 py-3 font-semibold text-strong transition hover:bg-bg"
+                >Descargar CV <i class="bi bi-download ms-1.5"></i
+              ></a>
             </div>
           </div>
+          <div class="flex justify-center">
+            <svg
+              class="float w-full max-w-md"
+              viewBox="0 0 440 400"
+              role="img"
+              aria-label="Ilustración de una terminal de comandos"
+            >
+              <circle
+                cx="340"
+                cy="80"
+                r="110"
+                fill="rgb(var(--brand))"
+                opacity=".12"
+              />
+              <rect
+                x="30"
+                y="60"
+                width="380"
+                height="280"
+                rx="16"
+                fill="rgb(var(--soft))"
+                stroke="rgb(var(--line))"
+                stroke-width="2"
+              />
+              <path
+                d="M30 76a16 16 0 0 1 16-16h348a16 16 0 0 1 16 16v26H30z"
+                fill="rgb(var(--line))"
+              />
+              <circle cx="56" cy="81" r="6" fill="rgb(var(--brand))" />
+              <circle
+                cx="78"
+                cy="81"
+                r="6"
+                fill="rgb(var(--brand))"
+                opacity=".6"
+              />
+              <circle
+                cx="100"
+                cy="81"
+                r="6"
+                fill="rgb(var(--brand))"
+                opacity=".3"
+              />
+              <g
+                font-family="ui-monospace, Menlo, Consolas, monospace"
+                font-size="17"
+              >
+                <text x="52" y="140" fill="rgb(var(--brand))">
+                  $ npm run dev
+                </text>
+                <text x="52" y="172" fill="rgb(var(--muted))">
+                  ✓ listo en 120 ms
+                </text>
+                <text x="52" y="212" fill="rgb(var(--brand))">
+                  $ git commit -m "feat"
+                </text>
+                <text x="52" y="244" fill="rgb(var(--muted))">
+                  ✓ 12 pruebas pasaron
+                </text>
+                <text x="52" y="284" fill="rgb(var(--brand))">$</text>
+              </g>
+              <rect
+                x="72"
+                y="269"
+                width="10"
+                height="19"
+                fill="rgb(var(--brand))"
+              />
+              <rect
+                x="270"
+                y="318"
+                width="150"
+                height="46"
+                rx="23"
+                fill="rgb(var(--bg))"
+                stroke="rgb(var(--brand))"
+                stroke-width="2"
+              />
+              <circle cx="296" cy="341" r="7" fill="rgb(var(--brand))" />
+              <text
+                x="312"
+                y="346"
+                font-size="14"
+                font-weight="700"
+                fill="rgb(var(--ink))"
+                font-family="'Plus Jakarta Sans', system-ui, sans-serif"
+              >
+                En línea
+              </text>
+            </svg>
+          </div>
+        </div>
+      </section>
+      <!--carrusel -->
+      <section class="carrucel" aria-label="Tecnologías">
+        <div
+          class="group flex overflow-hidden [mask-image:linear-gradient(90deg,transparent,#000_10%,#000_90%,transparent)] [-webkit-mask-image:linear-gradient(90deg,transparent,#000_10%,#000_90%,transparent)] [&_img]:opacity-40 [&_img]:saturate-50 [&_img]:transition [&_img:hover]:opacity-100 [&_img:hover]:saturate-100"
+        >
+          <!-- Copia 1 -->
           <div
-            class="right"
-            data-aos="fade-left"
-            data-aos-duration="1000"
-            data-aos-delay="100"
-            data-aos-easing="ease-out-cubic"
+            class="flex shrink-0 items-center animate-[tech-scroll_35s_linear_infinite] group-hover:[animation-play-state:paused] motion-reduce:animate-none"
           >
             <img
-              src="./assets/images/imgHome.svg"
-              class="img-fluid mt-5 mt-md-0"
-              alt="imagen computadora"
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg"
+              alt="HTML"
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg"
+              alt="CSS"
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg"
+              alt="JavaScript"
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/bootstrap/bootstrap-original.svg"
+              alt="Bootstrap"
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg"
+              alt="React"
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tailwindcss/tailwindcss-original.svg"
+              alt="Tailwind CSS"
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg"
+              alt="Node.js"
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg"
+              alt="Python"
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg"
+              alt="Java"
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/laravel/laravel-original.svg"
+              alt="Laravel"
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg"
+              alt="PostgreSQL"
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg"
+              alt="MongoDB"
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg"
+              alt="MySQL"
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg"
+              alt="Git"
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/figma/figma-original.svg"
+              alt="Figma"
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0 invert"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg"
+              alt="GitHub"
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/netlify/netlify-original.svg"
+              alt="Netlify"
+            />
+          </div>
+
+          <!-- Copia 2 (idéntica, solo para el bucle) -->
+          <div
+            aria-hidden="true"
+            class="flex shrink-0 items-center animate-[tech-scroll_35s_linear_infinite] group-hover:[animation-play-state:paused] motion-reduce:animate-none"
+          >
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/html5/html5-original.svg"
+              alt=""
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/css3/css3-original.svg"
+              alt=""
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/javascript/javascript-original.svg"
+              alt=""
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/bootstrap/bootstrap-original.svg"
+              alt=""
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/react/react-original.svg"
+              alt=""
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/tailwindcss/tailwindcss-original.svg"
+              alt=""
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/nodejs/nodejs-original.svg"
+              alt=""
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/python/python-original.svg"
+              alt=""
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/java/java-original.svg"
+              alt=""
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/laravel/laravel-original.svg"
+              alt=""
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/postgresql/postgresql-original.svg"
+              alt=""
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mongodb/mongodb-original.svg"
+              alt=""
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/mysql/mysql-original.svg"
+              alt=""
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/git/git-original.svg"
+              alt=""
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/figma/figma-original.svg"
+              alt=""
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0 invert"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/github/github-original.svg"
+              alt=""
+            />
+            <img
+              class="mr-14 h-10 w-10 shrink-0"
+              src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons/netlify/netlify-original.svg"
+              alt=""
             />
           </div>
         </div>
       </section>
+      <!-- Sobre mí -->
+      <section id="about" class="mx-auto max-w-6xl px-5 py-20">
+        <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">
+          Sobre mí
+        </h2>
 
-      <section id="about">
-        <div
-          class="container py-lg-2"
-          data-aos="fade-up"
-          data-aos-duration="1000"
-          data-aos-delay="200"
-        >
-          <div class="row align-items-center rounded-5 py-5 px-3 px-lg-5">
-            <!-- IMAGEN -->
+        <div class="mt-8 grid gap-10 md:grid-cols-5">
+          <div
+            class="space-y-4 text-lg leading-relaxed text-muted md:col-span-3"
+          >
+            <p>
+              Me considero una persona curiosa, creativa y comprometida con lo
+              que hace. Disfruto aprender nuevas tecnologías, explorar
+              diferentes herramientas y enfrentar nuevos retos.
+            </p>
+            <p>
+              Me interesa escribir código organizado, cuidar cada detalle y
+              encontrar mejores formas de desarrollar soluciones. Siempre busco
+              aprender y mejorar en cada proyecto.
+            </p>
+          </div>
+          <dl class="grid grid-cols-2 gap-4 md:col-span-2">
             <div
-              class="col-12 col-lg-5 mt-4 mt-md-0 text-center mb-0 mb-md-5 mb-lg-0 order-2 order-lg-1"
+              class="flex flex-col-reverse rounded-2xl border border-line bg-soft p-5"
             >
-              <div class="position-relative d-none d-lg-block">
-                <img
-                  src="./assets/images/profile.webp "
-                  alt="Ronald Mera"
-                  class="img-fluid"
+              <dt class="mt-1 text-sm text-muted">años de experiencia</dt>
+              <dd class="text-2xl font-extrabold text-strong">3+</dd>
+            </div>
+            <div
+              class="flex flex-col-reverse rounded-2xl border border-line bg-soft p-5"
+            >
+              <dt class="mt-1 text-sm text-muted">proyectos realizados</dt>
+              <dd class="text-2xl font-extrabold text-strong">5+</dd>
+            </div>
+            <div
+              class="flex flex-col-reverse rounded-2xl border border-line bg-soft p-5"
+            >
+              <dt class="mt-1 text-sm text-muted">frontend y backend</dt>
+              <dd class="text-2xl font-extrabold text-strong">Full stack</dd>
+            </div>
+            <div
+              class="flex flex-col-reverse rounded-2xl border border-line bg-soft p-5"
+            >
+              <dt class="mt-1 text-sm text-muted">mejora continua</dt>
+              <dd class="text-2xl font-extrabold text-strong">Aprendizaje</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <!-- Tecnologías -->
+      <section id="technologies" class="">
+        <div class="mx-auto max-w-6xl px-5 py-20">
+          <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">
+            Tecnologías
+          </h2>
+          <p class="mt-3 max-w-2xl text-lg text-muted">
+            Las herramientas que uso a diario para construir y publicar
+            software.
+          </p>
+          <div class="mt-10 grid gap-6 md:grid-cols-3">
+            <!-- Frontend -->
+            <div class="rounded-2xl border border-line bg-bg p-6">
+              <div class="flex items-center gap-3">
+                <div
+                  class="grid size-10 shrink-0 place-items-center rounded-xl bg-soft text-lg text-strong ring-1 ring-line"
+                >
+                  <i class="bi bi-window" aria-hidden="true"></i>
+                </div>
+                <h3 class="text-lg font-bold text-strong">Frontend</h3>
+              </div>
+
+              <ul class="mt-5 flex flex-wrap gap-2">
+                <li
+                  class="rounded-full bg-soft px-3 py-1.5 text-sm font-medium text-muted ring-1 ring-line"
+                >
+                  HTML
+                </li>
+                <li
+                  class="rounded-full bg-soft px-3 py-1.5 text-sm font-medium text-muted ring-1 ring-line"
+                >
+                  CSS
+                </li>
+                <li
+                  class="rounded-full bg-soft px-3 py-1.5 text-sm font-medium text-muted ring-1 ring-line"
+                >
+                  JavaScript
+                </li>
+                <li
+                  class="rounded-full bg-soft px-3 py-1.5 text-sm font-medium text-muted ring-1 ring-line"
+                >
+                  Bootstrap
+                </li>
+                <li
+                  class="rounded-full bg-soft px-3 py-1.5 text-sm font-medium text-muted ring-1 ring-line"
+                >
+                  React
+                </li>
+                <li
+                  class="rounded-full bg-soft px-3 py-1.5 text-sm font-medium text-muted ring-1 ring-line"
+                >
+                  Tailwind CSS
+                </li>
+              </ul>
+            </div>
+
+            <!-- Backend -->
+            <div class="rounded-2xl border border-line bg-bg p-6">
+              <div class="flex items-center gap-3">
+                <div
+                  class="grid size-10 shrink-0 place-items-center rounded-xl bg-soft text-lg text-strong ring-1 ring-line"
+                >
+                  <i class="bi bi-database" aria-hidden="true"></i>
+                </div>
+                <h3 class="text-lg font-bold text-strong">Backend</h3>
+              </div>
+
+              <ul class="mt-5 flex flex-wrap gap-2">
+                <li
+                  class="rounded-full bg-soft px-3 py-1.5 text-sm font-medium text-muted ring-1 ring-line"
+                >
+                  Node.js
+                </li>
+                <li
+                  class="rounded-full bg-soft px-3 py-1.5 text-sm font-medium text-muted ring-1 ring-line"
+                >
+                  Python
+                </li>
+                <li
+                  class="rounded-full bg-soft px-3 py-1.5 text-sm font-medium text-muted ring-1 ring-line"
+                >
+                  Java
+                </li>
+                <li
+                  class="rounded-full bg-soft px-3 py-1.5 text-sm font-medium text-muted ring-1 ring-line"
+                >
+                  Laravel
+                </li>
+                <li
+                  class="rounded-full bg-soft px-3 py-1.5 text-sm font-medium text-muted ring-1 ring-line"
+                >
+                  PostgreSQL
+                </li>
+                <li
+                  class="rounded-full bg-soft px-3 py-1.5 text-sm font-medium text-muted ring-1 ring-line"
+                >
+                  MongoDB
+                </li>
+                <li
+                  class="rounded-full bg-soft px-3 py-1.5 text-sm font-medium text-muted ring-1 ring-line"
+                >
+                  MySQL
+                </li>
+              </ul>
+            </div>
+            <!-- Herramientas -->
+            <div class="rounded-2xl border border-line bg-bg p-6">
+              <div class="flex items-center gap-3">
+                <div
+                  class="grid size-10 shrink-0 place-items-center rounded-xl bg-soft text-lg text-strong ring-1 ring-line"
+                >
+                  <i class="bi bi-tools" aria-hidden="true"></i>
+                </div>
+                <h3 class="text-lg font-bold text-strong">Herramientas</h3>
+              </div>
+
+              <ul class="mt-5 flex flex-wrap gap-2">
+                <li
+                  class="rounded-full bg-soft px-3 py-1.5 text-sm font-medium text-muted ring-1 ring-line"
+                >
+                  Git
+                </li>
+                <li
+                  class="rounded-full bg-soft px-3 py-1.5 text-sm font-medium text-muted ring-1 ring-line"
+                >
+                  Figma
+                </li>
+                <li
+                  class="rounded-full bg-soft px-3 py-1.5 text-sm font-medium text-muted ring-1 ring-line"
+                >
+                  GitHub
+                </li>
+                <li
+                  class="rounded-full bg-soft px-3 py-1.5 text-sm font-medium text-muted ring-1 ring-line"
+                >
+                  Netlify
+                </li>
+                <li
+                  class="rounded-full bg-soft px-3 py-1.5 text-sm font-medium text-muted ring-1 ring-line"
+                >
+                  Excel(VBA)
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Proyectos -->
+      <section id="projects" class="mx-auto max-w-6xl px-5 py-20">
+        <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">
+          Proyectos
+        </h2>
+
+        <p class="mt-3 max-w-2xl text-lg text-muted">
+          Una selección de algunos de mis trabajos realizados.
+        </p>
+        <div class="mt-10 grid gap-6 md:grid-cols-3">
+          <!-- Proyecto 1 -->
+          <article
+            class="flex flex-col overflow-hidden rounded-2xl border border-line"
+          >
+            <div class="h-36 bg-strong opacity-100" aria-hidden="true">
+              <img
+                src="/img/adm.webp"
+                alt=""
+                class="h-full w-full object-cover"
+              />
+            </div>
+            <div class="flex flex-1 flex-col p-6">
+              <h3 class="text-xl font-bold">Adm Tasks</h3>
+              <p class="mt-2 flex-1 leading-relaxed text-muted">
+                Aplicacion web para crear, editar y organizar tareas personales.
+              </p>
+              <ul class="mt-4 flex flex-wrap gap-2">
+                <li
+                  class="rounded-full bg-soft px-2.5 py-1 text-xs font-semibold text-strong"
+                >
+                  HTML
+                </li>
+                <li
+                  class="rounded-full bg-soft px-2.5 py-1 text-xs font-semibold text-strong"
+                >
+                  CSS
+                </li>
+                <li
+                  class="rounded-full bg-soft px-2.5 py-1 text-xs font-semibold text-strong"
+                >
+                  JavaScript
+                </li>
+                <li
+                  class="rounded-full bg-soft px-2.5 py-1 text-xs font-semibold text-strong"
+                >
+                  MySQL
+                </li>
+                <li
+                  class="rounded-full bg-soft px-2.5 py-1 text-xs font-semibold text-strong"
+                >
+                  GitHub
+                </li>
+                <li
+                  class="rounded-full bg-soft px-2.5 py-1 text-xs font-semibold text-strong"
+                >
+                  Laravel
+                </li>
+              </ul>
+              <a
+                href="https://github.com/Ronaldmera/admTareas/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mt-5 font-semibold text-strong hover:underline"
+                >Ver proyecto</a
+              >
+            </div>
+          </article>
+
+          <!-- Proyecto 2 -->
+          <article
+            class="flex flex-col overflow-hidden rounded-2xl border border-line"
+          >
+            <div class="h-36 opacity-75" aria-hidden="true">
+              <img
+                src="/img/territorioEspiral.webp"
+                alt=""
+                class="h-full w-full object-cover"
+              />
+            </div>
+            <div class="flex flex-1 flex-col p-6">
+              <h3 class="text-xl font-bold">Territorio Espiral</h3>
+              <p class="mt-2 flex-1 leading-relaxed text-muted">
+                Página web informativa realizada para un refugio de perros y
+                gatos.
+              </p>
+              <ul class="mt-4 flex flex-wrap gap-2">
+                <li
+                  class="rounded-full bg-soft px-2.5 py-1 text-xs font-semibold text-strong"
+                >
+                  HTML
+                </li>
+                <li
+                  class="rounded-full bg-soft px-2.5 py-1 text-xs font-semibold text-strong"
+                >
+                  CSS
+                </li>
+                <li
+                  class="rounded-full bg-soft px-2.5 py-1 text-xs font-semibold text-strong"
+                >
+                  JavaScript
+                </li>
+                <li
+                  class="rounded-full bg-soft px-2.5 py-1 text-xs font-semibold text-strong"
+                >
+                  Bootstrap
+                </li>
+                <li
+                  class="rounded-full bg-soft px-2.5 py-1 text-xs font-semibold text-strong"
+                >
+                  GitHub
+                </li>
+              </ul>
+              <a
+                href="https://territorioespiral.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mt-5 font-semibold text-strong hover:underline"
+                >Ver proyecto</a
+              >
+            </div>
+          </article>
+
+          <!-- Proyecto 3 -->
+          <article
+            class="flex flex-col overflow-hidden rounded-2xl border border-line bg-bg"
+          >
+            <div class="h-36 opacity-75" aria-hidden="true">
+              <img
+                src="/img/shuddaiFood.webp"
+                alt=""
+                class="h-full w-full object-cover"
+              />
+            </div>
+            <div class="flex flex-1 flex-col p-6">
+              <h3 class="text-xl font-bold">Shuddai Food</h3>
+              <p class="mt-2 flex-1 leading-relaxed text-muted">
+                Página web realizada para un local de comidas rápidas.
+              </p>
+              <ul class="mt-4 flex flex-wrap gap-2">
+                <li
+                  class="rounded-full bg-soft px-2.5 py-1 text-xs font-semibold text-strong"
+                >
+                  HTML
+                </li>
+                <li
+                  class="rounded-full bg-soft px-2.5 py-1 text-xs font-semibold text-strong"
+                >
+                  CSS
+                </li>
+                <li
+                  class="rounded-full bg-soft px-2.5 py-1 text-xs font-semibold text-strong"
+                >
+                  JavaScript
+                </li>
+                <li
+                  class="rounded-full bg-soft px-2.5 py-1 text-xs font-semibold text-strong"
+                >
+                  Bootstrap
+                </li>
+                <li
+                  class="rounded-full bg-soft px-2.5 py-1 text-xs font-semibold text-strong"
+                >
+                  GitHub
+                </li>
+              </ul>
+              <a
+                href="https://shuddaifoodtuchin.netlify.app/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="mt-5 font-semibold text-strong hover:underline"
+                >Ver proyecto</a
+              >
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Educación -->
+      <section
+        id="education"
+        class="mx-auto max-w-6xl border-t border-line px-5 py-20"
+      >
+        <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">
+          Educación
+        </h2>
+        <p class="mt-3 max-w-2xl text-lg text-muted">
+          Mi formación académica y los cursos con los que sigo aprendiendo.
+        </p>
+
+        <!-- Línea de tiempo -->
+        <ol class="relative mt-10 space-y-8 border-l border-line pl-8">
+          <li class="relative">
+            <span
+              class="absolute -left-[41px] top-1.5 h-4 w-4 rounded-full border-2 border-strong bg-bg"
+              aria-hidden="true"
+            ></span>
+            <article class="rounded-2xl border border-line bg-soft p-6">
+              <p
+                class="inline-block rounded-full bg-bg px-3 py-1 text-xs font-semibold text-strong ring-1 ring-line"
+              >
+                2024 – 2026
+              </p>
+              <h3 class="mt-3 text-xl font-bold">
+                Técnico en Programación de Software
+              </h3>
+              <p class="mt-1 font-medium text-strong">
+                Servicio Nacional de Aprendizaje - SENA
+              </p>
+              <p class="mt-3 leading-relaxed text-muted">
+                Formación en programación, desarrollo de aplicaciones y gestión
+                de bases de datos.
+              </p>
+            </article>
+          </li>
+
+          <li class="relative">
+            <span
+              class="absolute -left-[41px] top-1.5 h-4 w-4 rounded-full border-2 border-strong bg-bg"
+              aria-hidden="true"
+            ></span>
+            <article class="rounded-2xl border border-line bg-soft p-6">
+              <p
+                class="inline-block rounded-full bg-bg px-3 py-1 text-xs font-semibold text-strong ring-1 ring-line"
+              >
+                2015 – 2021
+              </p>
+              <h3 class="mt-3 text-xl font-bold">Bachiller Académico</h3>
+              <p class="mt-1 font-medium text-strong">
+                Instituto Nacional Mixto - INAMIX
+              </p>
+              <p class="mt-3 leading-relaxed text-muted">
+                Formación integral en diferentes áreas del conocimiento.
+              </p>
+            </article>
+          </li>
+        </ol>
+
+        <!-- Certificaciones y cursos -->
+        <h3 class="mt-14 text-xl font-bold">Certificaciones y cursos</h3>
+        <ul class="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <li class="rounded-2xl border border-line bg-soft p-5">
+            <p class="font-semibold">Excel Intermedio</p>
+            <p class="mt-1 text-sm text-muted">Santander Open Academy· 2026</p>
+          </li>
+          <li class="rounded-2xl border border-line bg-soft p-5">
+            <p class="font-semibold">Introducción a la Programación</p>
+            <p class="mt-1 text-sm text-muted">
+              Capacítate para el empleo · 2024
+            </p>
+          </li>
+          <li class="rounded-2xl border border-line bg-soft p-5">
+            <p class="font-semibold">Administrador de base de datos</p>
+            <p class="mt-1 text-sm text-muted">
+              Capacítate para el empleo · 2024
+            </p>
+          </li>
+        </ul>
+      </section>
+
+      <!-- Contacto -->
+      <section id="contact" class="bg-soft">
+        <div class="mx-auto grid max-w-6xl gap-10 px-5 py-20 md:grid-cols-2">
+          <div>
+            <h2 class="text-3xl font-extrabold tracking-tight sm:text-4xl">
+              Contacto
+            </h2>
+            <p class="mt-4 max-w-md text-lg leading-relaxed text-muted">
+              ¿Tienes una idea o un proyecto en mente? Cuéntame qué necesitas y
+              te respondo lo antes posible.
+            </p>
+            <ul class="mt-8 space-y-3 text-muted">
+              <li>
+                <a
+                  class="font-semibold text-strong hover:underline"
+                  href="mailto:ronaldalme1230@gmail.com"
+                  >ronaldalme1230@gmail.com</a
+                >
+              </li>
+              <li>
+                <a
+                  class="font-semibold text-strong hover:underline"
+                  href="https://github.com/Ronaldmera"
+                  target="_blank"
+                  >GitHub</a
+                >
+              </li>
+              <li>
+                <a
+                  class="font-semibold text-strong hover:underline"
+                  href="https://www.linkedin.com/in/ronald-mera-330683315"
+                  target="_blank"
+                  >LinkedIn</a
+                >
+              </li>
+            </ul>
+          </div>
+          <div class="rounded-2xl border border-line bg-bg p-6 sm:p-8">
+            <form id="contact-form" class="space-y-4">
+              <div>
+                <label for="name" class="mb-1.5 block text-sm font-semibold"
+                  >Nombre</label
+                >
+                <input
+                  id="name"
+                  type="text"
+                  autocomplete="name"
+                  required
+                  class="w-full rounded-xl border border-line bg-bg px-4 py-3 text-muted"
                 />
-                <p class="mt-2">
-                  <i class="bi bi-code-square me-1 text-primary"></i>
-                  Desarrollador de Software
-                </p>
               </div>
-            </div>
-
-            <!-- CONTENIDO -->
-            <div class="col-12 col-lg-7 order-1 order-lg-2">
-              <small class="text-uppercase"> Sobre mí </small>
-
-              <h2 class="mt-2 color-white">
-                Hola, soy <span class="text-primary">Ronald</span> Mera
-              </h2>
-
-              <p class="mt-4">
-                Desarrollador apasionado por crear experiencias web funcionales,
-                intuitivas y enfocadas en resolver problemas reales.
-              </p>
-
-              <p class="">
-                Disfruto aprender constantemente, enfrentar nuevos retos y
-                transformar ideas en proyectos útiles y bien estructurados.
-              </p>
-
-              <!-- MINI DATOS -->
-              <div class="row mt-4 g-3">
-                <!-- Resolutivo -->
-                <div class="col-6 col-md-4">
-                  <div class="rounded-4 p-2 p-sm-4 h-100 shadow-sm">
-                    <i
-                      class="bi bi-lightbulb d-block fs-2 text-primary mb-2"
-                    ></i>
-                    <h6 class="fw-bold mb-2 color-white">Resolutivo</h6>
-                    <p class="small mb-0">
-                      Encuentro soluciones prácticas y efectivas frente a
-                      cualquier desafío.
-                    </p>
-                  </div>
-                </div>
-
-                <!-- Aprendizaje Constante -->
-                <div class="col-6 col-md-4">
-                  <div class="rounded-4 p-2 p-sm-4 h-100 shadow-sm">
-                    <i class="bi bi-book d-block fs-2 text-primary mb-2"></i>
-                    <h6 class="fw-bold mb-2 color-white">
-                      Aprendizaje Constante
-                    </h6>
-                    <p class="small mb-0">
-                      Me mantengo actualizado con nuevas tecnologías y buenas
-                      prácticas.
-                    </p>
-                  </div>
-                </div>
-
-                <!-- Trabajo en equipo -->
-                <div class="col-6 col-md-4">
-                  <div class="rounded-4 p-2 p-sm-4 h-100 shadow-sm">
-                    <i class="bi bi-people d-block fs-2 text-primary mb-2"></i>
-                    <h6 class="fw-bold mb-2 color-white">Trabajo en equipo</h6>
-                    <p class="small mb-0">
-                      Colaboro de forma abierta y empática para lograr objetivos
-                      comunes.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section class="stats bg-color-secondary py-3 mt-5">
-        <div class="container">
-          <div class="row text-center">
-            <div class="col-6 col-md-3 mb-4 mb-md-0">
-              <div class="stat">
-                <h2 class="color-white">
-                  <span class="counter fw-light" data-target="5">0</span
-                  ><span class="text-primary">+</span>
-                </h2>
-                <p>Proyectos</p>
-              </div>
-            </div>
-
-            <div class="col-6 col-md-3 mb-4 mb-md-0">
-              <div class="stat">
-                <h2>
-                  <span class="counter fw-light color-white" data-target="7"
-                    >0</span
-                  ><span class="text-primary">+</span>
-                </h2>
-                <p>Tecnologías</p>
-              </div>
-            </div>
-
-            <div class="col-6 col-md-3">
-              <div class="stat">
-                <h2>
-                  <span class="counter fw-light color-white" data-target="3"
-                    >0</span
-                  >
-                </h2>
-                <p>Años de Apredizaje</p>
-              </div>
-            </div>
-            <div class="col-6 col-md-3">
-              <div class="stat">
-                <h2>
-                  <span class="counter fw-light color-white" data-target="5"
-                    >0</span
-                  ><span class="text-primary">+</span>
-                </h2>
-                <p>APIs integradas</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section id="technologies" class="mt-5 py-1">
-        <div class="container my-5 py-lg-5">
-          <h2 class="text-center title">Tecnologías</h2>
-          <p class="description mb-5 mx-auto">
-            Mi stack tecnológico está enfocado en el desarrollo web full stack,
-            combinando herramientas modernas para crear soluciones eficientes y
-            escalables.
-          </p>
-
-          <div class="row g-4 mt-5">
-            <!-- FRONTEND -->
-            <div class="col-12 col-md-4 shadow-sm">
-              <div class="rounded-4 p-4 text-center h-100 bg-color-secondary">
-                <i
-                  class="bi bi-window d-block fs-1 mb-3 text-primary"
-                  id="icons"
-                ></i>
-                <h4 class="fw-bold mb-3 color-white">Frontend</h4>
-                <p class="text-start">
-                  Me enfoco en crear interfaces modernas y funcionales, cuidando
-                  la experiencia del usuario.
-                </p>
-                <small class="d-block mt-3 text-uppercase fw-bold mb-3"
-                  >Tecnologías</small
+              <div>
+                <label for="email" class="mb-1.5 block text-sm font-semibold"
+                  >Correo electrónico</label
                 >
-                <ul class="text-start">
-                  <li>HTML</li>
-                  <li>CSS</li>
-                  <li>JavaScript</li>
-                  <li>React</li>
-                  <li>Bootstrap</li>
-                </ul>
+                <input
+                  id="email"
+                  type="email"
+                  autocomplete="email"
+                  required
+                  class="w-full rounded-xl border border-line bg-bg px-4 py-3 text-muted"
+                />
               </div>
-            </div>
-
-            <!-- BACKEND -->
-            <div class="col-12 col-md-4 shadow-sm">
-              <div class="rounded-4 p-4 text-center h-100 bg-color-secondary">
-                <i
-                  class="bi bi-server d-block fs-1 mb-3 text-primary"
-                  id="icons"
-                ></i>
-                <h5 class="fw-bold mb-3 color-white">Backend</h5>
-                <p class="text-start">
-                  Desarrollo APIs y sistemas robustos que garantizan rendimiento
-                  y seguridad.
-                </p>
-                <small class="d-block mt-3 text-uppercase fw-bold mb-3"
-                  >Tecnologías</small
+              <div>
+                <label for="msg" class="mb-1.5 block text-sm font-semibold"
+                  >Mensaje</label
                 >
-                <ul class="text-start">
-                  <li>PHP</li>
-                  <li>Laravel</li>
-                  <li>MySQL</li>
-                  <li>PostgreSQL</li>
-                  <li>MongoDB</li>
-                </ul>
+                <textarea
+                  id="msg"
+                  rows="4"
+                  required
+                  class="w-full rounded-xl border border-line bg-bg px-4 py-3 text-muted"
+                ></textarea>
               </div>
-            </div>
-
-            <!-- CONTROL DE VERSIONES -->
-            <div class="col-12 col-md-4 shadow-sm">
-              <div class="rounded-4 p-4 text-center h-100 bg-color-secondary">
-                <i
-                  class="bi bi-git d-block fs-1 mb-3 text-primary"
-                  id="icons"
-                ></i>
-                <h4 class="fw-bold mb-3 color-white">Control de versiones</h4>
-                <p class="text-start">
-                  Mantengo un flujo de trabajo ordenado y colaborativo mediante
-                  herramientas de control de código.
-                </p>
-                <small class="d-block mt-3 text-uppercase fw-bold mb-3"
-                  >Herramientas</small
-                >
-                <ul class="text-start">
-                  <li>Git</li>
-                  <li>GitHub</li>
-                </ul>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <!-- Sección de título y descripción -->
-      <section id="projects-header" class="py-1">
-        <div class="container py-5 my-5 text-center">
-          <h2 class="title fw-bolder">Proyectos</h2>
-
-          <p class="description mb-5 text-start mx-auto">
-            Una selección de proyectos donde he convertido ideas en experiencias
-            digitales funcionales, modernas y enfocadas en resolver necesidades
-            reales.
-          </p>
-        </div>
-      </section>
-
-      <!-- Sección de tarjetas -->
-      <section id="projects-cards">
-        <div class="container">
-          <div class="container-projects row">
-            <div class="swiper swiper-web rounded-4">
-              <div class="swiper-wrapper">
-                <!-- Slide 1 -->
-                <div class="swiper-slide shadow-sm">
-                  <div class="card h-100 w-100">
-                    <img
-                      src="/assets/images/projects/adm.webp"
-                      class="card-img-top"
-                      alt="ADM Tasks"
-                      loading="lazy"
-                    />
-                    <div class="card-body d-flex flex-column">
-                      <h6
-                        class="align-self-start px-1 px-sm-2 py-sm-1 rounded-pill small text-white-50"
-                      >
-                        Desarrollo Web
-                      </h6>
-                      <h4 class="card-title text-center text-white-custom">
-                        ADM Tasks
-                      </h4>
-                      <p class="card-text">
-                        Aplicación web para crear, editar y organizar tareas
-                        personales.
-                      </p>
-                      <div class="technologies pb-3">
-                        <h5 class="text-center text-white-50">Tecnologías</h5>
-                        <ul
-                          class="d-flex gap-0 flex-wrap flex-column text-white-50"
-                        >
-                          <li class="p-1 pb-0">HTML</li>
-                          <li class="p-1 pb-0">CSS</li>
-                          <li class="p-1 pb-0">JavaScript</li>
-                          <li class="p-1 pb-0">MySQL</li>
-                          <li class="p-1 pb-0">GitHub</li>
-                          <li class="p-1 pb-0">Laravel</li>
-                        </ul>
-                      </div>
-                      <a
-                        href="https://github.com/Ronaldmera/admTareas/"
-                        target="_blank"
-                        class="btn mt-auto d-flex justify-content-center"
-                        >Explorar</a
-                      >
-                    </div>
-                  </div>
-                </div>
-
-                <!-- Slide 2 -->
-                <div class="swiper-slide shadow-sm">
-                  <div class="card h-100 w-100">
-                    <img
-                      src="/assets/images/projects/territorioEspiral.webp"
-                      class="card-img-top"
-                      alt="Territorio Espiral"
-                      loading="lazy"
-                    />
-                    <div class="card-body d-flex flex-column">
-                      <h6
-                        class="align-self-start px-1 px-sm-2 py-sm-1 rounded-pill small text-white-50"
-                      >
-                        Desarrollo Web
-                      </h6>
-                      <h4 class="card-title text-center text-white-custom">
-                        Territorio Espiral
-                      </h4>
-                      <p class="card-text">
-                        Página web realizada para un refugio de animales.
-                      </p>
-                      <div class="technologies pb-3">
-                        <h5 class="text-center text-white-50 mt-2">
-                          Tecnologías
-                        </h5>
-                        <ul
-                          class="d-flex gap-0 flex-wrap flex-column text-white-50"
-                        >
-                          <li class="p-1 pb-0">HTML</li>
-                          <li class="p-1 pb-0">CSS</li>
-                          <li class="p-1 pb-0">JavaScript</li>
-                          <li class="p-1 pb-0">Bootstrap</li>
-                          <li class="p-1 pb-0">GitHub</li>
-                        </ul>
-                      </div>
-                      <a
-                        href="http://territorioespiral.netlify.app/"
-                        target="_blank"
-                        class="btn mt-auto d-flex justify-content-center"
-                        >Explorar</a
-                      >
-                    </div>
-                  </div>
-                </div>
-
-                <!-- Slide 3 -->
-                <div class="swiper-slide shadow-sm">
-                  <div class="card h-100 w-100">
-                    <img
-                      src="/assets/images/projects/shuddaiFood.webp"
-                      class="card-img-top"
-                      alt="Shuddai Food"
-                      loading="lazy"
-                    />
-                    <div class="card-body d-flex flex-column">
-                      <h6
-                        class="align-self-start px-1 px-sm-2 py-sm-1 rounded-pill small text-white-50"
-                      >
-                        Desarrollo Web
-                      </h6>
-                      <h4 class="card-title text-center text-white-custom">
-                        Shuddai Food
-                      </h4>
-                      <p class="card-text">
-                        Sitio web informativo para un negocio de comidas rápidas
-                        con contacto por WhatsApp.
-                      </p>
-                      <div class="technologies pb-3">
-                        <h5 class="text-center text-white-50">Tecnologías</h5>
-                        <ul
-                          class="d-flex gap-0 flex-wrap flex-column text-white-50"
-                        >
-                          <li class="p-1 pb-0">HTML</li>
-                          <li class="p-1 pb-0">CSS</li>
-                          <li class="p-1 pb-0">JavaScript</li>
-                          <li class="p-1 pb-0">Bootstrap</li>
-                          <li class="p-1 pb-0">GitHub</li>
-                        </ul>
-                      </div>
-                      <a
-                        href="https://shuddaifoodtuchin.netlify.app/"
-                        target="_blank"
-                        class="btn mt-auto d-flex justify-content-center"
-                        >Explorar</a
-                      >
-                    </div>
-                  </div>
-                </div>
-
-                <!-- Slide 4 -->
-                <div class="swiper-slide shadow-sm">
-                  <div class="card h-100 w-100">
-                    <img
-                      src="/assets/images/projects/wellWoman.webp"
-                      class="card-img-top"
-                      alt="Well Woman"
-                      loading="lazy"
-                    />
-                    <div class="card-body d-flex flex-column">
-                      <h6
-                        class="align-self-start px-1 px-sm-2 py-sm-1 rounded-pill small text-white-50"
-                      >
-                        Desarrollo Web
-                      </h6>
-                      <h4 class="card-title text-center text-white-custom">
-                        Well Woman
-                      </h4>
-                      <p class="card-text">
-                        Plataforma web de bienestar femenino con consejos, foros
-                        y tienda especializada.
-                      </p>
-                      <div class="technologies pb-3">
-                        <h5 class="text-center text-white-50">Tecnologías</h5>
-                        <ul
-                          class="d-flex gap-0 flex-wrap flex-column text-white-50"
-                        >
-                          <li class="p-1 pb-0">HTML</li>
-                          <li class="p-1 pb-0">CSS</li>
-                          <li class="p-1 pb-0">JavaScript</li>
-                          <li class="p-1 pb-0">MySQL</li>
-                          <li class="p-1 pb-0">GitHub</li>
-                          <li class="p-1 pb-0">Laravel</li>
-                        </ul>
-                      </div>
-                      <a
-                        href="https://github.com/HaJuegos/WellWoman"
-                        target="_blank"
-                        class="btn mt-auto d-flex justify-content-center"
-                        >Explorar</a
-                      >
-                    </div>
-                  </div>
-                </div>
-                <!-- Slide 5 -->
-                <div class="swiper-slide shadow-sm">
-                  <div class="card h-100 w-100">
-                    <img
-                      src="/assets/images/projects/report.webp"
-                      class="card-img-top"
-                      alt="Faltantes NC"
-                      loading="lazy"
-                    />
-                    <div class="card-body d-flex flex-column">
-                      <h6
-                        class="align-self-start px-1 px-sm-2 py-sm-1 rounded-pill small text-white-50"
-                      >
-                        Automatización VBA
-                      </h6>
-                      <h4 class="card-title text-center text-white-custom">
-                        Faltantes NC
-                      </h4>
-                      <p class="card-text">
-                        Automatiza la creación de informes semanales de equipos
-                        faltantes, reduciendo tiempo y errores.
-                      </p>
-                      <div class="technologies pb-3">
-                        <h5 class="text-center text-white-50">Tecnologías</h5>
-                        <ul
-                          class="d-flex gap-0 flex-wrap flex-column text-white-50"
-                        >
-                          <li class="p-1 pb-0">Excel</li>
-                          <li class="p-1 pb-0">Visual Basic (VBA)</li>
-                        </ul>
-                      </div>
-                      <a
-                        href="https://github.com/Ronaldmera/admTareas/"
-                        target="_blank"
-                        class="btn mt-auto d-flex justify-content-center"
-                        >Explorar</a
-                      >
-                    </div>
-                  </div>
-                </div>
-              </div>
-              <div class="swiper-pagination"></div>
-              <!-- If we need navigation buttons -->
-              <div class="swiper-button-prev"></div>
-              <div class="swiper-button-next"></div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section id="education">
-        <div class="container my-lg-5 py-5">
-          <h2 class="text-start mb-4 text-center">Educación</h2>
-
-          <div class="row rounded-5 shadow-sm">
-            <div class="col-12 d-flex flex-column justify-content-center gap-3">
-              <p class="description mb-5 mx-auto text-start">
-                Mi formación académica ha sido clave para construir bases
-                sólidas en desarrollo de software y seguir creciendo
-                profesionalmente como programador.
-              </p>
-              <div class="container px-0">
-                <div class="row g-3">
-                  <!-- Card 1 -->
-                  <div class="col-12 col-md-6">
-                    <div
-                      class="card-education d-flex gap-2 rounded-3 py-2 px-3 bg-cards-study text-white"
-                    >
-                      <div class="icon">
-                        <i class="bi bi-mortarboard bg-icons-study fs-1"></i>
-                      </div>
-                      <div class="content">
-                        <h5 class="color-white">
-                          Técnico en Programación de Software
-                        </h5>
-                        <p class="institution">Sena</p>
-                        <p class="year">2026</p>
-                      </div>
-                    </div>
-                  </div>
-
-                  <!-- Card 2 -->
-                  <div class="col-12 col-md-6">
-                    <a
-                      href="https://capacitateparaelempleo.org/verifica/dafc055d-f832-40a4-b20d-512940635cea/1f067fc9-d6da-44c5-84cd-abdf2046c4d1"
-                      target="_blank"
-                      class="text-decoration-none"
-                    >
-                      <div
-                        class="card-education d-flex gap-2 rounded-3 py-2 px-3 bg-cards-study text-white"
-                      >
-                        <div class="icon">
-                          <i class="bi bi-award bg-icons-study fs-1"></i>
-                        </div>
-                        <div class="content">
-                          <h5 class="color-white">
-                            Introducción a la Programación
-                          </h5>
-                          <p class="institution">Capacítate para el empleo</p>
-                          <p class="year">2024</p>
-                        </div>
-                      </div>
-                    </a>
-                  </div>
-
-                  <!-- Card 3 -->
-                  <div class="col-12 col-md-6">
-                    <a
-                      href="https://capacitateparaelempleo.org/verifica/dafc055d-f832-40a4-b20d-512940635cea/58d61277-463f-410e-8936-97fe9e09465f"
-                      target="_blank"
-                      class="text-decoration-none"
-                    >
-                      <div
-                        class="card-education d-flex gap-2 rounded-3 py-2 px-3 bg-cards-study text-white"
-                      >
-                        <div class="icon">
-                          <i class="bi bi-backpack bg-icons-study fs-1"></i>
-                        </div>
-                        <div class="content">
-                          <h5 class="color-white">
-                            Administrador de Bases de Datos
-                          </h5>
-                          <p class="institution">Capacítate para el empleo</p>
-                          <p class="year">2024</p>
-                        </div>
-                      </div>
-                    </a>
-                  </div>
-                  <!-- Card 4 -->
-                  <div class="col-12 col-md-6">
-                    <div
-                      class="card-education d-flex gap-2 rounded-3 py-2 px-3 bg-cards-study text-white"
-                    >
-                      <div class="icon">
-                        <i class="bi bi-mortarboard bg-icons-study fs-1"></i>
-                      </div>
-                      <div class="content">
-                        <h5 class="color-white">Bachiller Académico</h5>
-                        <p class="institution">
-                          Instituto Nacional Mixto INAMIX
-                        </p>
-                        <p class="year">2021</p>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-      <section id="contact">
-        <div
-          class="container py-5 d-flex flex-column justify-content-center align-items-center pb-lg-4"
-          data-aos="fade-up"
-          data-aos-delay="400"
-          data-aos-easing="ease-out-quart"
-        >
-          <h2 class="text-center mb-4">Contáctame</h2>
-          <p class="text-start pb-3">
-            ¿Tienes un proyecto en mente? ¡Escríbeme y lo haremos realidad!
-          </p>
-          <div class="container-contact">
-            <div class="box bg-color-secondary shadow-sm">
-              <span class="title-form">Formulario de Contacto</span>
-              <form class="form text-muted" id="contact-form">
-                <div class="group">
-                  <label for="from_name">Nombre</label>
-                  <input
-                    placeholder=""
-                    type="text"
-                    required=""
-                    id="from_name"
-                  />
-                </div>
-                <div class="group">
-                  <label for="from_email">Correo</label>
-                  <input
-                    placeholder=""
-                    type="email"
-                    id="from_email"
-                    name="email"
-                    required=""
-                  />
-                </div>
-                <div class="group">
-                  <label for="comment">Agrega el texto aquí</label>
-                  <textarea
-                    placeholder=""
-                    id="comment"
-                    name="comment"
-                    rows="5"
-                    required=""
-                  ></textarea>
-                </div>
-                <button type="submit" id="btn-submit">Enviar</button>
-              </form>
-            </div>
+              <p
+                id="status"
+                class="min-h-[1.25rem] text-sm font-medium text-strong"
+                role="status"
+              ></p>
+              <button
+                id="send"
+                type="submit"
+                class="w-full rounded-xl bg-strong px-6 py-3 font-semibold text-onstrong transition hover:opacity-90"
+              >
+                Enviar mensaje
+              </button>
+            </form>
           </div>
         </div>
       </section>
     </main>
-    <!-- loader -->
-    <!-- From Uiverse.io by Nawsome -->
-    <div class="box-loader">
-      <div
-        aria-label="Orange and tan hamster running in a metal wheel"
-        role="img"
-        class="wheel-and-hamster"
-      >
-        <div class="wheel"></div>
-        <div class="hamster">
-          <div class="hamster__body">
-            <div class="hamster__head">
-              <div class="hamster__ear"></div>
-              <div class="hamster__eye"></div>
-              <div class="hamster__nose"></div>
-            </div>
-            <div class="hamster__limb hamster__limb--fr"></div>
-            <div class="hamster__limb hamster__limb--fl"></div>
-            <div class="hamster__limb hamster__limb--br"></div>
-            <div class="hamster__limb hamster__limb--bl"></div>
-            <div class="hamster__tail"></div>
-          </div>
-        </div>
-        <div class="spoke"></div>
-      </div>
-    </div>
-    <!-- Modal -->
-    <div class="modal fade" id="statusModal" tabindex="-1" aria-hidden="true">
-      <div class="modal-dialog modal-dialog-centered">
-        <div class="modal-content">
-          <div class="modal-header">
-            <h5 class="modal-title">Estado de envío</h5>
-            <button
-              type="button"
-              class="btn-close"
-              data-bs-dismiss="modal"
-              aria-label="Cerrar"
-            ></button>
-          </div>
-          <div class="modal-body">
-            <p class="text-status-form"></p>
-          </div>
-          <div class="modal-footer">
-            <button
-              type="button"
-              class="btn btn-success"
-              data-bs-dismiss="modal"
-            >
-              Cerrar
-            </button>
-          </div>
-        </div>
-      </div>
-    </div>
-    <!-- boton flotante de whatsApp -->
-    <div
-      class="position-fixed bottom-0 end-0 me-4 me-md-5 mb-5 z-3 whatsApp-flotante"
-    >
-      <a
-        href="https://wa.me/+573005791413"
-        target="_blank"
-        class="bi bi-whatsapp"
-      ></a>
-    </div>
-    <!-- footer -->
-    <div class="mt-0 mt-md-4">
-      <footer class="text-start rounded-top-5 text-white">
-        <!-- Grid container -->
-        <div class="container p-4 pb-0">
-          <!-- Section: Links -->
-          <section class="">
-            <!--Grid row-->
-            <div class="row">
-              <!-- Grid column -->
-              <div class="col-md-3 col-lg-3 col-xl-3 mx-auto mt-3">
-                <h6 class="text-uppercase mb-4 font-weight-bold">Ronald Dev</h6>
-                <p class="text-white-50">
+
+    <!-- Footer -->
+    <div class="mt-0 md:mt-4">
+      <footer class="rounded-t-3xl text-start text-white">
+        <div class="mx-auto max-w-7xl px-4 py-6 sm:px-6 lg:px-8">
+          <!-- Enlaces -->
+          <section>
+            <div class="grid grid-cols-1 gap-8 sm:grid-cols-2 md:grid-cols-3">
+              <!-- Marca -->
+              <div class="mx-auto mt-3 w-full">
+                <h6 class="mb-4 text-base font-bold uppercase">Ronald Dev</h6>
+                <p class="text-white/50">
                   Gracias por visitar mi página web :)
                 </p>
               </div>
-              <!-- Grid column -->
-              <hr class="w-100 clearfix d-md-none" />
-              <!-- Grid column -->
-              <div class="col-md-3 col-lg-2 col-xl-2 mx-auto mt-3">
-                <h6 class="text-uppercase mb-4 font-weight-bold">
+
+              <!-- Enlaces útiles -->
+              <div class="mx-auto mt-3 w-full">
+                <h6 class="mb-4 text-base font-bold uppercase">
                   Enlaces útiles
                 </h6>
-                <p><a href="#home" class="text-white-50">Inicio</a></p>
-                <p><a href="#about" class="text-white-50">Sobre mí</a></p>
-                <p>
-                  <a href="#technologies" class="text-white-50">Tecnologías</a>
+
+                <p class="mb-3">
+                  <a
+                    href="#home"
+                    class="text-white/50 transition hover:text-white"
+                  >
+                    Inicio
+                  </a>
                 </p>
-                <p>
-                  <a href="#projects-header" class="text-white-50">Proyectos</a>
+
+                <p class="mb-3">
+                  <a
+                    href="#about"
+                    class="text-white/50 transition hover:text-white"
+                  >
+                    Sobre mí
+                  </a>
+                </p>
+
+                <p class="mb-3">
+                  <a
+                    href="#technologies"
+                    class="text-white/50 transition hover:text-white"
+                  >
+                    Tecnologías
+                  </a>
+                </p>
+
+                <p class="mb-3">
+                  <a
+                    href="#projects"
+                    class="text-white/50 transition hover:text-white"
+                  >
+                    Proyectos
+                  </a>
                 </p>
               </div>
 
-              <hr class="w-100 clearfix d-md-none" />
+              <!-- Contacto -->
+              <div class="mx-auto mt-3 w-full">
+                <h6 class="mb-4 text-base font-bold uppercase">Contacto</h6>
 
-              <!-- Grid column -->
-              <div class="col-md-4 col-lg-3 col-xl-3 mx-auto mt-3">
-                <h6 class="text-uppercase mb-4 font-weight-bold">Contacto</h6>
-                <p>
-                  <i class="fas fa-envelope mr-3"></i>
+                <p class="mb-3 flex items-center gap-3">
+                  <i class="fas fa-envelope"></i>
                   <a
                     href="mailto:ronaldalme1230@gmail.com"
-                    class="text-white-50"
-                    >ronaldalme1230@gmail.com</a
+                    class="text-white/50 transition hover:text-white"
                   >
+                    ronaldalme1230@gmail.com
+                  </a>
                 </p>
-                <p class="text-white-50">
-                  <i class="fas fa-phone mr-3"></i> +57 3005791413
+
+                <p class="flex items-center gap-3 text-white/50">
+                  <i class="fas fa-phone"></i>
+                  +57 3005791413
                 </p>
               </div>
             </div>
-            <!--Grid row-->
           </section>
-          <!-- Section: Links -->
 
-          <hr class="my-3" />
+          <!-- Separador -->
+          <hr class="my-6 border-white/20" />
 
-          <!-- Section: Copyright -->
-          <section class="p-3 pt-0">
-            <div class="row d-flex align-items-center">
-              <div class="col-md-7 col-lg-8 text-center text-md-start">
-                <div class="credits px-3">
-                  <p>
-                    <i class="bi bi-palette me-1"></i>
-                    Ilustraciones:
-                    <a
-                      href="https://storyset.com/people"
-                      class="text-white"
-                      target="_blank"
-                      >People illustrations by Storyset</a
-                    >
-                  </p>
-                </div>
+          <!-- Copyright -->
+          <section class="pt-0">
+            <div
+              class="flex flex-col items-center gap-6 md:flex-row md:justify-between"
+            >
+              <!-- Créditos y derechos -->
+              <div class="w-full text-center md:w-2/3 md:text-left">
                 <div class="p-3">
-                  © <span id="date"></span> Ronald Dev. Todos los derechos
+                  © <span id="dateFooter"></span> Ronald Dev. Todos los derechos
                   reservados.
                 </div>
               </div>
 
+              <!-- Redes sociales -->
               <div
-                class="col-md-5 col-lg-4 ml-lg-0 text-center text-md-end d-flex justify-content-center justify-content-md-end gap-0"
+                class="flex w-full items-center justify-center gap-5 md:w-1/3 md:justify-end"
               >
                 <a
                   href="https://wa.me/+573005791413"
                   target="_blank"
-                  class="text-white me-4 text-decoration-none"
+                  rel="noopener noreferrer"
+                  class="text-lg text-white transition hover:text-white/60"
+                  aria-label="WhatsApp"
                 >
                   <i class="bi bi-whatsapp"></i>
                 </a>
+
                 <a
                   href="https://www.facebook.com/ronald.mera.5070?mibextid=rS40aB7S9Ucbxw6v"
-                  class="text-white me-4 text-decoration-none"
                   target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-lg text-white transition hover:text-white/60"
+                  aria-label="Facebook"
                 >
                   <i class="bi bi-facebook"></i>
                 </a>
 
                 <a
                   href="https://www.instagram.com/ronaldalme1230?igsh=YzljYTk1ODg3Zg=="
-                  class="text-white me-4 text-decoration-none"
                   target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-lg text-white transition hover:text-white/60"
+                  aria-label="Instagram"
                 >
                   <i class="bi bi-instagram"></i>
                 </a>
+
                 <a
                   href="https://www.linkedin.com/in/ronald-mera-330683315?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app"
-                  class="text-white me-4 text-decoration-none"
                   target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-lg text-white transition hover:text-white/60"
+                  aria-label="LinkedIn"
                 >
                   <i class="bi bi-linkedin"></i>
                 </a>
+
                 <a
                   href="https://github.com/Ronaldmera"
-                  class="text-white me-4 text-decoration-none"
                   target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-lg text-white transition hover:text-white/60"
+                  aria-label="GitHub"
                 >
                   <i class="bi bi-github"></i>
                 </a>
+
                 <a
                   href="https://www.tiktok.com/@ronaldmera941?_t=ZS-8wsMpOb09vE&_r=1"
-                  class="text-white me-4 text-decoration-none"
                   target="_blank"
+                  rel="noopener noreferrer"
+                  class="text-lg text-white transition hover:text-white/60"
+                  aria-label="TikTok"
                 >
                   <i class="bi bi-tiktok"></i>
                 </a>
@@ -1053,8 +1115,13 @@
           </section>
         </div>
       </footer>
-      <!-- Footer -->
     </div>
-    <!-- End of .container -->
+
+    <!-- loader -->
+    <div
+      class="loader hidden fixed inset-0 z-[9999] items-center justify-center bg-bg/90"
+    >
+      <p class="text-lg font-semibold text-white">Cargando...</p>
+    </div>
   </body>
 </html>

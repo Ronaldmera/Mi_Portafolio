@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@source "../js/main.js";
+
+@theme {
+  --font-sans:
+    "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  --color-bg: rgb(var(--bg));
+  --color-soft: rgb(var(--soft));
+  --color-ink: rgb(var(--ink));
+  --color-muted: rgb(var(--muted));
+  --color-line: rgb(var(--line));
+  --color-brand: rgb(var(--brand));
+  --color-strong: rgb(var(--strong));
+  --color-onstrong: rgb(var(--onstrong));
+}
+@keyframes tech-scroll {
+  to {
+    transform: translateX(-100%);
+  }
+}
+:root {
+  color-scheme: dark;
+  --bg: 15 21 23; /* #0F1517 */
+  --soft: 22 31 34; /* #161F22 */
+  --ink: 234 242 241; /* #EAF2F1 */
+  --muted: 154 175 173; /* #9AAFAD */
+  --line: 39 54 58; /* #27363A */
+  --brand: 60 217 176; /* #3CD9B0 */
+  --strong: 60 217 176; /* #3CD9B0 */
+  --onstrong: 7 33 27; /* #07211B */
+  box-sizing: border-box;
+  padding-top: env(safe-area-inset-top, 0px);
+  padding-bottom: env(safe-area-inset-bottom, 0px);
+}
+/* eliminar bg de chrome al hacer clik en sugerencias de los inputs */
+input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 1000px #0f1517 inset !important;
+  -webkit-text-fill-color: #eaf2f1 !important;
+}
+
+html {
+  scroll-padding-top: calc(5rem + env(safe-area-inset-top, 0px));
+}
+body {
+  background: rgb(var(--bg));
+  color: rgb(var(--ink));
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto;
+  height: env(safe-area-inset-top, 0px);
+  z-index: 60;
+  background: rgb(var(--bg));
+}
+header.site {
+  top: env(safe-area-inset-top, 0px);
+}
+.nav-link[aria-current="true"] {
+  color: rgb(var(--strong));
+}
+.nav-link[aria-current="true"]::after {
+  transform: scaleX(1);
+}
+.nav-link::after {
+  content: "";
+  display: block;
+  height: 2px;
+  background: rgb(var(--brand));
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.2s;
+}
+.nav-link:hover::after {
+  transform: scaleX(1);
+}
+.float {
+  animation: float 6s ease-in-out infinite;
+}
+@keyframes float {
+  50% {
+    transform: translateY(-10px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .float {
+    animation: none;
+  }
+  html {
+    scroll-behavior: auto;
+  }
+}
+:focus-visible {
+  outline: 3px solid rgb(var(--brand));
+  outline-offset: 3px;
+  border-radius: 6px;
+}
