@@ -93,8 +93,8 @@ body::before {
   z-index: 60;
   background: rgb(var(--bg));
 }
-/* estilos h2 */
-h2 {
+/* estilos subtitulos */
+.subtitle {
   font-family: var(--font-display);
   font-size: 14px;
   font-weight: 600;
@@ -103,7 +103,7 @@ h2 {
   text-transform: uppercase;
 }
 
-h2::before {
+.subtitle::before {
   content: "";
   display: inline-block;
   width: 25px;
@@ -146,4 +146,13 @@ header.site {
   outline: 3px solid rgb(var(--brand));
   outline-offset: 3px;
   border-radius: 6px;
+}
+.policy-page {
+  font-size: 1rem;
+}
+.policy-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-transform: capitalize;
+  letter-spacing: normal;
 }

@@ -73,3 +73,11 @@ document.addEventListener("DOMContentLoaded", function () {
 const dateContainer = document.getElementById("dateFooter");
 let today = new Date();
 dateContainer.textContent = today.getFullYear();
+
+//control del ckeckbox del formulario de contacto
+const privacy = document.getElementById("privacy");
+const btnSend = document.getElementById("btn-send");
+
+privacy.addEventListener("change", () => {
+  btnSend.disabled = !privacy.checked;
+});

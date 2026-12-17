@@ -322,7 +322,7 @@
       <!-- Sobre mí -->
 
       <section id="sobre-mi" class="mx-auto max-w-7xl px-5 py-20">
-        <h2 class="pb-8 text-strong">Sobre mí</h2>
+        <h2 class="subtitle pb-8 text-strong">Sobre mí</h2>
 
         <div class="grid items-center gap-10 md:grid-cols-5">
           <!-- Texto -->
@@ -409,7 +409,7 @@
           <div class="grid gap-10 md:grid-cols-[1fr_1.5fr] md:gap-16">
             <!-- Título -->
             <div>
-              <h2 class="text-strong">Servicios</h2>
+              <h2 class="subtitle text-strong">Servicios</h2>
               <h3 class="title-large">
                 Lo que puedo hacer <span class="text-strong">por ti.</span>
               </h3>
@@ -481,7 +481,7 @@
         <div class="mx-auto max-w-7xl xl px-5 py-20">
           <!-- Encabezado -->
           <div class="mb-14">
-            <h2 class="pb-5 text-sky-300">Tecnologías</h2>
+            <h2 class="subtitle pb-5 text-sky-300">Tecnologías</h2>
 
             <h3 class="title-large pb-5 text-white">
               Las herramientas detrás de cada proyecto.
@@ -558,7 +558,7 @@
       <!-- Proyectos -->
       <section id="proyectos" class="bg-soft">
         <div class="mx-auto max-w-7xl px-5 py-20">
-          <h2 class="pb-5 text-strong">Proyectos</h2>
+          <h2 class="subtitle pb-5 text-strong">Proyectos</h2>
           <h3 class="title-large text-black">
             Cada proyecto, una nueva
             <span class="text-strong">experiencia.</span>
@@ -790,7 +790,7 @@
 
       <section id="education" class="bg-bg">
         <div class="mx-auto max-w-7xl border-t border-line px-5 py-20">
-          <h2 class="pb-5 text-strong">Educación</h2>
+          <h2 class="subtitle pb-5 text-strong">Educación</h2>
           <h3 class="title-large">
             Aprendiendo y
             <span class="text-strong">creciendo profesionalmente.</span>
@@ -994,10 +994,36 @@
                   class="w-full rounded-xl border border-line bg-bg px-4 py-3 text-muted"
                 ></textarea>
               </div>
+              <!-- Autorización de datos personales -->
+              <div class="flex items-start gap-2.5">
+                <input
+                  type="checkbox"
+                  id="privacy"
+                  name="privacy"
+                  required
+                  class="mt-1 size-4 shrink-0 cursor-pointer accent-strong"
+                />
+
+                <label
+                  for="privacy"
+                  class="max-w-xl text-sm text-muted leading-relaxed"
+                >
+                  He leído y autorizo el tratamiento de mis datos personales de
+                  acuerdo con la
+                  <a
+                    href="/politica-privacidad.html"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="font-semibold text-strong hover:underline"
+                    >Política de Tratamiento de Datos Personales</a
+                  >.
+                </label>
+              </div>
               <button
-                id="send"
+                id="btn-send"
                 type="submit"
-                class="w-full rounded-xl bg-strong px-6 py-3 font-semibold text-onstrong transition hover:opacity-90"
+                disabled
+                class="w-full rounded-xl bg-strong px-6 py-3 font-semibold text-onstrong transition enabled:hover:opacity-90 disabled:cursor-not-allowed disabled:bg-gray-400"
               >
                 Enviar mensaje
               </button>
@@ -1103,12 +1129,22 @@
             <div
               class="flex flex-col items-center gap-6 md:flex-row md:justify-between"
             >
-              <!-- Créditos y derechos -->
-              <div class="w-full text-center md:w-2/3 md:text-left">
-                <div class="p-3">
+              <!-- Créditos y política de privacidad -->
+              <div
+                class="flex w-full flex-col items-center gap-2 md:w-2/3 md:flex-row md:justify-between"
+              >
+                <p class="p-3 text-center md:text-left">
                   © <span id="dateFooter"></span> Ronald Dev. Todos los derechos
                   reservados.
-                </div>
+                </p>
+
+                <a
+                  href="/politica-privacidad.html"
+                  target="_blank"
+                  class="text-sm"
+                >
+                  Política de privacidad
+                </a>
               </div>
 
               <!-- Redes sociales -->
